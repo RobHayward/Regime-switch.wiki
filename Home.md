@@ -2,7 +2,9 @@ Emerging and developed countries were affected by the 2007 to 2008 financial cri
 
 The relationship between developed and emerging financial systems can be modelled as a system that switches between conditions of calm and conditions of financial stress. 
 
-The none-linear assessment of carry-trade returns is dependent on the level of international risk aversion, the stance of core country monetary policy and the ability of financial institutions to make credit available to periphery countries. 
+The non-linear assessment of carry-trade returns is dependent on the level of international risk aversion, the stance of core country monetary policy and the ability of financial institutions to make credit available to periphery countries. 
+
+***
 
 The outflow of capital from emerging economies is one of the strands of this research.  The FT story on capital flows 
 http://www.ft.com/cms/s/0/cd212164-f429-11e4-bd16-00144feab7de.html will provide an overview of the outflow that has taken place. 
