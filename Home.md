@@ -1,3 +1,9 @@
+Emerging and developed countries were affected by the 2007 to 2008 financial crisis in different ways.   While many developed economies suffered GDP contraction, increased unemployment and expanded fiscal deficits as a result of the global financial shock, developed countries were more immune outside of the contraction of trade credit temporarily undermined exports and economic growth. Understanding the financial relationship between developed countries with their sophisticated financial systems and developing nations has become key to understanding the way that the central bank monetary stance and the financial health of developed countries can spill over to emerging economies. 
+
+The relationship between developed and emerging financial systems can be modelled as a system that switches between conditions of calm and conditions of financial stress. 
+
+The none-linear assessment of carry-trade returns is dependent on the level of international risk aversion, the stance of core country monetary policy and the ability of financial institutions to make credit available to periphery countries. 
+
 The outflow of capital from emerging economies is one of the strands of this research.  The FT story on capital flows 
 http://www.ft.com/cms/s/0/cd212164-f429-11e4-bd16-00144feab7de.html will provide an overview of the outflow that has taken place. 
 
