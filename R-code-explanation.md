@@ -1,0 +1,4 @@
+These are the R files
+* Test2Sttes: This will assess the two regime model for each of the pairs; this can also produce the table that can be changed according to funding currency. A list is created for each of the exchange rates. A histogram of the calm and crash dimensions can be created. It is also possible to plot the histogram of each of the regimes on the same chart. 
+* Test3States: This will test the three states regime model and put the returns into the three states ordered according to return size.  The average states can be recorded and the average of particular sets (according to nature of exchange rate). 
+* 
